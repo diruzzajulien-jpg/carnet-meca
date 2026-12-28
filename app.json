@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Carnet Méca",
+    "slug": "carnet-meca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "carnetmeca",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.carnetmeca"
+    },
+    "android": {
+      "package": "app.carnetmeca",
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
