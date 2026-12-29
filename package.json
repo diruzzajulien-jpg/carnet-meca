@@ -1,6 +1,6 @@
 {
   "name": "carnet-meca",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "main": "expo-router/entry",
   "scripts": {
@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "babel-preset-expo": "~58.0.0",
     "expo": "~58.1.5",
     "expo-constants": "~58.0.16",
     "expo-linking": "~58.0.18",

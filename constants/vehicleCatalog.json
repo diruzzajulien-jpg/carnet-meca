@@ -1,0 +1,368 @@
+{
+  "yearMin": 1985,
+  "yearMax": 2026,
+  "brands": [
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "models": [
+        { "id": "serie-3", "name": "Série 3", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "320i-bvm", "label": "320i · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" },
+          { "id": "320d-bva", "label": "320d · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" },
+          { "id": "330e", "label": "330e · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]},
+        { "id": "serie-5", "name": "Série 5", "yearFrom": 1988, "yearTo": 2026, "powertrains": [
+          { "id": "520d", "label": "520d · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" },
+          { "id": "530i", "label": "530i · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "x3", "name": "X3", "yearFrom": 2004, "yearTo": 2026, "powertrains": [
+          { "id": "x3-20d", "label": "xDrive20d · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes-Benz",
+      "models": [
+        { "id": "classe-c", "name": "Classe C", "yearFrom": 1993, "yearTo": 2026, "powertrains": [
+          { "id": "c220d", "label": "C 220 d · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" },
+          { "id": "c200", "label": "C 200 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "classe-e", "name": "Classe E", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "e220d", "label": "E 220 d · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]},
+        { "id": "190", "name": "190", "yearFrom": 1985, "yearTo": 1993, "powertrains": [
+          { "id": "190e", "label": "190 E · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "peugeot",
+      "name": "Peugeot",
+      "models": [
+        { "id": "205", "name": "205", "yearFrom": 1985, "yearTo": 1998, "powertrains": [
+          { "id": "205-gti", "label": "1.9 GTI · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" },
+          { "id": "205-xd", "label": "1.8 XD · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]},
+        { "id": "308", "name": "308", "yearFrom": 2007, "yearTo": 2026, "powertrains": [
+          { "id": "308-hdi", "label": "1.6 HDi · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" },
+          { "id": "308-puretech", "label": "1.2 PureTech · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "3008", "name": "3008", "yearFrom": 2009, "yearTo": 2026, "powertrains": [
+          { "id": "3008-hybrid", "label": "Hybrid 225 · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "renault",
+      "name": "Renault",
+      "models": [
+        { "id": "clio", "name": "Clio", "yearFrom": 1990, "yearTo": 2026, "powertrains": [
+          { "id": "clio-tce", "label": "TCe 90 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" },
+          { "id": "clio-dci", "label": "dCi 85 · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]},
+        { "id": "megane", "name": "Mégane", "yearFrom": 1996, "yearTo": 2026, "powertrains": [
+          { "id": "megane-dci", "label": "1.5 dCi · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]},
+        { "id": "r5", "name": "Super 5 / R5", "yearFrom": 1985, "yearTo": 1996, "powertrains": [
+          { "id": "r5-gtx", "label": "GTX · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "vw",
+      "name": "Volkswagen",
+      "models": [
+        { "id": "golf", "name": "Golf", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "golf-tdi", "label": "2.0 TDI · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" },
+          { "id": "golf-tsi", "label": "1.5 TSI · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "polo", "name": "Polo", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "polo-tsi", "label": "1.0 TSI · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "passat", "name": "Passat", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "passat-tdi", "label": "2.0 TDI · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "models": [
+        { "id": "a3", "name": "A3", "yearFrom": 1996, "yearTo": 2026, "powertrains": [
+          { "id": "a3-tdi", "label": "2.0 TDI · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]},
+        { "id": "a4", "name": "A4", "yearFrom": 1995, "yearTo": 2026, "powertrains": [
+          { "id": "a4-tfsi", "label": "2.0 TFSI · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "80", "name": "80 / 90", "yearFrom": 1985, "yearTo": 1996, "powertrains": [
+          { "id": "80-20", "label": "2.0 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "models": [
+        { "id": "corolla", "name": "Corolla", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "corolla-hybrid", "label": "Hybride 1.8 · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" },
+          { "id": "corolla-16", "label": "1.6 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "rav4", "name": "RAV4", "yearFrom": 1994, "yearTo": 2026, "powertrains": [
+          { "id": "rav4-hybrid", "label": "Hybride AWD · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]},
+        { "id": "yaris", "name": "Yaris", "yearFrom": 1999, "yearTo": 2026, "powertrains": [
+          { "id": "yaris-hybrid", "label": "Hybride · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "models": [
+        { "id": "civic", "name": "Civic", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "civic-16", "label": "1.6 i-VTEC · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" },
+          { "id": "civic-hybrid", "label": "e:HEV · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]},
+        { "id": "crv", "name": "CR-V", "yearFrom": 1997, "yearTo": 2026, "powertrains": [
+          { "id": "crv-20", "label": "2.0 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "accord", "name": "Accord", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "accord-24", "label": "2.4 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "models": [
+        { "id": "mx5", "name": "MX-5", "yearFrom": 1989, "yearTo": 2026, "powertrains": [
+          { "id": "mx5-20", "label": "2.0 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "mazda3", "name": "Mazda3", "yearFrom": 2004, "yearTo": 2026, "powertrains": [
+          { "id": "m3-20", "label": "2.0 Skyactiv-G · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "323", "name": "323", "yearFrom": 1985, "yearTo": 2003, "powertrains": [
+          { "id": "323-16", "label": "1.6 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "models": [
+        { "id": "impreza", "name": "Impreza", "yearFrom": 1993, "yearTo": 2026, "powertrains": [
+          { "id": "impreza-20", "label": "2.0 AWD · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "forester", "name": "Forester", "yearFrom": 1997, "yearTo": 2026, "powertrains": [
+          { "id": "forester-25", "label": "2.5 AWD · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "outback", "name": "Outback", "yearFrom": 1995, "yearTo": 2026, "powertrains": [
+          { "id": "outback-25", "label": "2.5 AWD · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "models": [
+        { "id": "focus", "name": "Focus", "yearFrom": 1998, "yearTo": 2025, "powertrains": [
+          { "id": "focus-tdci", "label": "1.5 TDCi · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]},
+        { "id": "fiesta", "name": "Fiesta", "yearFrom": 1985, "yearTo": 2023, "powertrains": [
+          { "id": "fiesta-10", "label": "1.0 EcoBoost · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "f150", "name": "F-150", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "f150-35", "label": "3.5 EcoBoost · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "models": [
+        { "id": "911", "name": "911", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "911-carrera", "label": "Carrera · Essence · Automatique", "energy": "essence", "gearbox": "automatique" },
+          { "id": "911-bvm", "label": "Carrera · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "944", "name": "944", "yearFrom": 1985, "yearTo": 1991, "powertrains": [
+          { "id": "944-25", "label": "2.5 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "cayenne", "name": "Cayenne", "yearFrom": 2003, "yearTo": 2026, "powertrains": [
+          { "id": "cayenne-v6", "label": "V6 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "citroen",
+      "name": "Citroën",
+      "models": [
+        { "id": "c3", "name": "C3", "yearFrom": 2002, "yearTo": 2026, "powertrains": [
+          { "id": "c3-puretech", "label": "1.2 PureTech · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "bx", "name": "BX", "yearFrom": 1985, "yearTo": 1994, "powertrains": [
+          { "id": "bx-19", "label": "1.9 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "berlingo", "name": "Berlingo", "yearFrom": 1996, "yearTo": 2026, "powertrains": [
+          { "id": "berlingo-hdi", "label": "1.6 HDi · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "opel",
+      "name": "Opel",
+      "models": [
+        { "id": "corsa", "name": "Corsa", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "corsa-12", "label": "1.2 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "astra", "name": "Astra", "yearFrom": 1991, "yearTo": 2026, "powertrains": [
+          { "id": "astra-cdti", "label": "1.6 CDTI · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "fiat",
+      "name": "Fiat",
+      "models": [
+        { "id": "500", "name": "500", "yearFrom": 2007, "yearTo": 2026, "powertrains": [
+          { "id": "500-12", "label": "1.2 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "panda", "name": "Panda", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "panda-12", "label": "1.2 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "uno", "name": "Uno", "yearFrom": 1985, "yearTo": 1995, "powertrains": [
+          { "id": "uno-60", "label": "60 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "mini",
+      "name": "Mini",
+      "models": [
+        { "id": "cooper", "name": "Cooper", "yearFrom": 2001, "yearTo": 2026, "powertrains": [
+          { "id": "cooper-15", "label": "Cooper 1.5 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "classic", "name": "Mini classique", "yearFrom": 1985, "yearTo": 2000, "powertrains": [
+          { "id": "mini-13", "label": "1.3 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "volvo",
+      "name": "Volvo",
+      "models": [
+        { "id": "240", "name": "240", "yearFrom": 1985, "yearTo": 1993, "powertrains": [
+          { "id": "240-23", "label": "2.3 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "v70", "name": "V70", "yearFrom": 1997, "yearTo": 2016, "powertrains": [
+          { "id": "v70-d5", "label": "D5 · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]},
+        { "id": "xc60", "name": "XC60", "yearFrom": 2008, "yearTo": 2026, "powertrains": [
+          { "id": "xc60-t6", "label": "T6 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "nissan",
+      "name": "Nissan",
+      "models": [
+        { "id": "qashqai", "name": "Qashqai", "yearFrom": 2007, "yearTo": 2026, "powertrains": [
+          { "id": "qashqai-dci", "label": "1.5 dCi · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]},
+        { "id": "micra", "name": "Micra", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "micra-12", "label": "1.2 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "leaf", "name": "Leaf", "yearFrom": 2011, "yearTo": 2026, "powertrains": [
+          { "id": "leaf-ev", "label": "Électrique · Automatique", "energy": "electrique", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "hyundai",
+      "name": "Hyundai",
+      "models": [
+        { "id": "tucson", "name": "Tucson", "yearFrom": 2005, "yearTo": 2026, "powertrains": [
+          { "id": "tucson-crdi", "label": "1.6 CRDi · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]},
+        { "id": "i30", "name": "i30", "yearFrom": 2007, "yearTo": 2026, "powertrains": [
+          { "id": "i30-16", "label": "1.6 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "kia",
+      "name": "Kia",
+      "models": [
+        { "id": "sportage", "name": "Sportage", "yearFrom": 1995, "yearTo": 2026, "powertrains": [
+          { "id": "sportage-crdi", "label": "1.6 CRDi · Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]},
+        { "id": "ceed", "name": "Ceed", "yearFrom": 2007, "yearTo": 2026, "powertrains": [
+          { "id": "ceed-16", "label": "1.6 CRDi · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "jeep",
+      "name": "Jeep",
+      "models": [
+        { "id": "wrangler", "name": "Wrangler", "yearFrom": 1987, "yearTo": 2026, "powertrains": [
+          { "id": "wrangler-36", "label": "3.6 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "cherokee", "name": "Cherokee", "yearFrom": 1985, "yearTo": 2026, "powertrains": [
+          { "id": "cherokee-20", "label": "2.0 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "chevrolet",
+      "name": "Chevrolet",
+      "models": [
+        { "id": "silverado", "name": "Silverado", "yearFrom": 1999, "yearTo": 2026, "powertrains": [
+          { "id": "silverado-53", "label": "5.3 V8 · Essence · Automatique", "energy": "essence", "gearbox": "automatique" }
+        ]},
+        { "id": "camaro", "name": "Camaro", "yearFrom": 1985, "yearTo": 2024, "powertrains": [
+          { "id": "camaro-ss", "label": "SS · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "models": [
+        { "id": "is", "name": "IS", "yearFrom": 1999, "yearTo": 2026, "powertrains": [
+          { "id": "is300h", "label": "300h · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]},
+        { "id": "rx", "name": "RX", "yearFrom": 1998, "yearTo": 2026, "powertrains": [
+          { "id": "rx450h", "label": "450h · Hybride · Automatique", "energy": "hybride", "gearbox": "automatique" }
+        ]}
+      ]
+    },
+    {
+      "id": "alfa",
+      "name": "Alfa Romeo",
+      "models": [
+        { "id": "giulia", "name": "Giulia", "yearFrom": 2016, "yearTo": 2026, "powertrains": [
+          { "id": "giulia-22", "label": "2.2 Diesel · Automatique", "energy": "diesel", "gearbox": "automatique" }
+        ]},
+        { "id": "spider", "name": "Spider", "yearFrom": 1985, "yearTo": 1994, "powertrains": [
+          { "id": "spider-20", "label": "2.0 · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]},
+        { "id": "147", "name": "147", "yearFrom": 2000, "yearTo": 2010, "powertrains": [
+          { "id": "147-jtd", "label": "1.9 JTD · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]}
+      ]
+    },
+    {
+      "id": "skoda",
+      "name": "Škoda",
+      "models": [
+        { "id": "octavia", "name": "Octavia", "yearFrom": 1996, "yearTo": 2026, "powertrains": [
+          { "id": "octavia-tdi", "label": "2.0 TDI · Diesel · Manuelle", "energy": "diesel", "gearbox": "manuelle" }
+        ]},
+        { "id": "fabia", "name": "Fabia", "yearFrom": 2000, "yearTo": 2026, "powertrains": [
+          { "id": "fabia-tsi", "label": "1.0 TSI · Essence · Manuelle", "energy": "essence", "gearbox": "manuelle" }
+        ]}
+      ]
+    }
+  ]
+}

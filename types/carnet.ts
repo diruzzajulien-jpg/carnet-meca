@@ -1,7 +1,10 @@
 /**
- * Modèle de domaine Carnet Méca (V1).
+ * Modèle de domaine Carnet Méca (V2).
  * Les dates sont des chaînes ISO `AAAA-MM-JJ`. Les kilométrages sont en km
  * sur les deux marchés. Les montants sont en centimes (EUR ou CAD).
+ *
+ * `oemCode` / `oemMatchStatus` préparent le rapprochement constructeur (V2+).
+ * Aucun comparateur OEM n'est exposé dans l'interface pour l'instant.
  */
 
 export type Market = 'FR_EU' | 'QC_CA';
@@ -37,6 +40,9 @@ export type Grade = 'A+' | 'A' | 'B' | 'C';
 
 export type Currency = 'EUR' | 'CAD';
 
+/** Statut de rapprochement d'un code constructeur. `null` tant que rien n'a été tenté. */
+export type OemMatchStatus = 'unmatched' | 'suggested' | 'confirmed' | 'rejected';
+
 export interface Vehicle {
   id: string;
   ownerId: string;
@@ -47,6 +53,9 @@ export interface Vehicle {
   vin?: string;
   licensePlate?: string;
   fuel?: string;
+  energy?: string;
+  gearbox?: string;
+  powertrainLabel?: string;
   /** Mise en circulation. Début de la fenêtre « score global » si connu. */
   inServiceOn?: string;
   inServiceOdometerKm?: number;
@@ -64,6 +73,10 @@ export interface NewVehicleInput {
   model: string;
   year: number;
   vin?: string;
+  fuel?: string;
+  energy?: string;
+  gearbox?: string;
+  powertrainLabel?: string;
   purchasedOn: string;
   purchaseOdometerKm: number;
   currentOdometerKm: number;
@@ -86,6 +99,9 @@ export interface ScheduleItem {
   /** Dernier point de référence connu (sinon : début de fenêtre). */
   baselineOn?: string;
   baselineOdometerKm?: number;
+  /** Code constructeur optionnel, ex. INSPECTION_1, SERVICE_A. */
+  oemCode?: string | null;
+  oemMatchStatus?: OemMatchStatus | null;
 }
 
 export interface Intervention {
@@ -102,6 +118,8 @@ export interface Intervention {
   notes?: string;
   amountCents?: number;
   currency?: Currency;
+  oemCode?: string | null;
+  oemMatchStatus?: OemMatchStatus | null;
 }
 
 export interface LegalRecord {

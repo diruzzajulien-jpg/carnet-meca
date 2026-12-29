@@ -1,5 +1,6 @@
--- Carnet Méca V1 — schéma de base.
+-- Carnet Méca V2 — schéma de base.
 -- À coller dans l’éditeur SQL Supabase (rôle postgres). Ré-exécutable.
+-- oem_code / oem_match_status : préparation V2+, sans comparateur côté app.
 
 do $$ begin
   create type public.market_code as enum ('FR_EU', 'QC_CA');
@@ -59,6 +60,9 @@ create table if not exists public.vehicles (
   vin text,
   license_plate text,
   fuel text,
+  energy text,
+  gearbox text,
+  powertrain_label text,
   in_service_on date,
   in_service_odometer_km integer check (in_service_odometer_km is null or in_service_odometer_km >= 0),
   purchased_on date not null,
@@ -106,6 +110,8 @@ create table if not exists public.schedules (
   legal_kind public.legal_doc_kind,
   baseline_on date,
   baseline_odometer_km integer check (baseline_odometer_km is null or baseline_odometer_km >= 0),
+  oem_code text,
+  oem_match_status text,
   created_at timestamptz not null default now(),
   unique (vehicle_id, code),
   constraint schedules_has_rule check (
@@ -128,6 +134,8 @@ create table if not exists public.interventions (
   notes text,
   amount_cents integer check (amount_cents is null or amount_cents >= 0),
   currency text check (currency is null or currency in ('EUR', 'CAD')),
+  oem_code text,
+  oem_match_status text,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
@@ -302,3 +310,12 @@ create policy evidence_storage_delete on storage.objects
     bucket_id = 'evidence'
     and (storage.foldername(name))[1] = auth.uid()::text
   );
+
+-- Mise à niveau d'une base V1 déjà collée. Sans effet si les colonnes existent.
+alter table public.vehicles add column if not exists energy text;
+alter table public.vehicles add column if not exists gearbox text;
+alter table public.vehicles add column if not exists powertrain_label text;
+alter table public.schedules add column if not exists oem_code text;
+alter table public.schedules add column if not exists oem_match_status text;
+alter table public.interventions add column if not exists oem_code text;
+alter table public.interventions add column if not exists oem_match_status text;
